@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" a href="https://cdn-icons-png.flaticon.com/128/7477/7477790.png">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Weather Forecast App</title>
+</head>
+
+<body id="body" class="min-h-screen bg-gradient-to-br from-blue-300 to-indigo-800 text-white">
+  
+  <!-- Header -->
+  <header class="text-center py-6 text-3xl font-bold tracking-wide">
+     ⛅ Weather Forecast
+  </header>
+
+  <!-- Search Section -->
+  <div class="max-w-xl mx-auto bg-white/20 backdrop-blur-md p-6 rounded-xl shadow-lg">
+    <div class="flex gap-2">
+      <input id="cityInput" type="text" placeholder="Enter city name..." class="w-full p-3 rounded text-black"/>
+      
+      <button id="searchBtn" class="bg-yellow-400 text-black px-4 rounded font-semibold hover:bg-yellow-300">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button id="locationBtn" class="w-full bg-green-500 text-black p-2 rounded font-semibold hover:bg-green-400">
+      📍 Use Current Location
+      </button>
+
+    </div>
+    
+    <!-- Recent Searches -->
+    <select id="recentCities" class="hidden mt-3 w-full p-2 rounded text-black"></select>
+
+    <!-- Error Message -->
+    <p id="error" class="text-red-500 mt-3 hidden"></p>
+
+  </div>
+
+ <!-- Current Weather Card --> 
+  <section id="currentWeather" class="hidden mt-6 flex justify-center">
+  <div class="bg-white/20 backdrop-blur-md rounded-xl px-6 py-4 w-[260px] text-center shadow-md">
+    
+    <h2 id="cityName" class="text-2xl font-bold leading-tight"></h2>
+    <p id="date" class="text-s text-gray-100 mb-2"></p>
+
+    <div class="flex items-center justify-center gap-3 my-3">
+      <img id="weatherIcon" class="w-10 h-10" alt="weather"/>
+
+      <span id="temperature" class="text-4xl font-bold"></span>
+      <span class="text-xs flex items-center gap-1">
+        Wind : <span id="wind"></span>
+      </span>
+
+    </div>
+
+    <button id="toggleUnit" class="text-s underline hover:text-black mb-2">
+      Toggle °C / °F
+    </button>
+
+    <div class="flex justify-center text-s gap-1">
+      💧 <span id="humidity"></span>
+    </div>
+
+    <p id="alert" class="mt-2 text-s text-red-400 font-semibold hidden"></p>
+  </div>
+
+</section>
+
+<!-- 5 Day Forecast -->
+ <section id="forecast" class="mt-6 hidden">
+  
+  <h3 class="text-center text-xl font-bold mb-4">5-Day Forecast</h3>
+  <div id="forecastCards" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4 px-6"></div>
+  
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
