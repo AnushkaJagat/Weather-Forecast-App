@@ -1,0 +1,17 @@
+.rainy {
+  background: linear-gradient(to bottom, #3a7bd5, #3a6073);
+}
+
+.sunny {
+  background: linear-gradient(to bottom, #f8a643, #fdd521);
+}
+
+.cloudy {
+  background: linear-gradient(to bottom, #757f9a, #d7dde8);
+}
+
+.snowy {
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+}
+
+
